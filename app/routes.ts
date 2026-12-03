@@ -5,4 +5,5 @@ export default [
   route("ferramentas", "./routes/ferramentas.tsx"),
   route("pct", "./routes/pct.tsx"),
   route("justificar", "./routes/justificar.tsx"),
+  route("privacidade", "./routes/privacidade.tsx"),
 ] satisfies RouteConfig;
